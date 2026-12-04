@@ -1,5 +1,5 @@
 // All page content lives here so it can be edited without touching components.
-const a = (file) => `/assets/${file}`;
+const a = (file) => `./assets/${file}`;
 
 export const NAV_LINKS = [
   { id: 'home', label: 'Home' },

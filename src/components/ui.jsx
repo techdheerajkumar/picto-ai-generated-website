@@ -45,7 +45,7 @@ export function SocialLinks({ items, className = '' }) {
 }
 
 export function Pagination() {
-  return <img className="pagination" src="/assets/pagination.svg" alt="" width="70" height="8" />;
+  return <img className="pagination" src="./assets/pagination.svg" alt="" width="70" height="8" />;
 }
 
 export function SectionHeading({ title, subtitle, align = 'center', className = '' }) {

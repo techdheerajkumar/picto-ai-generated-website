@@ -23,7 +23,7 @@ export default function Hero() {
               <div className="stats__group" key={s.label}>
                 {i > 0 && (
                   <span className="stats__divider" aria-hidden="true">
-                    <img src="/assets/stat-divider.svg" alt="" width="106" height="3" />
+                    <img src="./assets/stat-divider.svg" alt="" width="106" height="3" />
                   </span>
                 )}
                 <div className="stats__item">
@@ -36,7 +36,7 @@ export default function Hero() {
         </div>
 
         <div className="hero__photo">
-          <img src="/assets/hero.webp" fetchPriority="high" alt="Portrait of Brooklyn Gilbert" />
+          <img src="./assets/hero.webp" fetchPriority="high" alt="Portrait of Brooklyn Gilbert" />
         </div>
       </div>
     </section>

@@ -11,7 +11,7 @@ export default function CallToAction() {
           Let's discuss your project!
         </h2>
         <p className="cta__sub">{LOREM_SUB}</p>
-        <Button href="#contact" icon="/assets/arrow-right-white.svg">
+        <Button href="#contact" icon="./assets/arrow-right-white.svg">
           Let’s work Together
         </Button>
       </div>

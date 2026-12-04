@@ -16,9 +16,9 @@ export default function App() {
     <div className="page">
       {/* Soft blurred colour blobs behind the page, exported from Figma */}
       <div className="page__bg" aria-hidden="true">
-        <img className="page__bg-main" src="/assets/bg.webp" alt="" decoding="async" />
-        <img className="page__bg-blob page__bg-blob--left" src="/assets/ellipse-5.webp" alt="" decoding="async" />
-        <img className="page__bg-blob page__bg-blob--right" src="/assets/ellipse-4.webp" alt="" decoding="async" />
+        <img className="page__bg-main" src="./assets/bg.webp" alt="" decoding="async" />
+        <img className="page__bg-blob page__bg-blob--left" src="./assets/ellipse-5.webp" alt="" decoding="async" />
+        <img className="page__bg-blob page__bg-blob--right" src="./assets/ellipse-4.webp" alt="" decoding="async" />
       </div>
 
       <Header />

@@ -8,7 +8,7 @@ export default function About() {
         <div className="about__card">
           <div className="about__media">
             <div className="about__photo">
-              <img src="/assets/about.webp" loading="lazy" decoding="async" alt="Brooklyn Gilbert at work" />
+              <img src="./assets/about.webp" loading="lazy" decoding="async" alt="Brooklyn Gilbert at work" />
             </div>
             <SocialLinks items={ABOUT_SOCIALS} className="socials--card" />
           </div>
@@ -27,7 +27,7 @@ export default function About() {
             </div>
             <div className="about__actions">
               <Button href="#portfolio">My Project</Button>
-              <Button variant="outline" icon="/assets/icon-download.svg" iconPosition="left" href="#">
+              <Button variant="outline" icon="./assets/icon-download.svg" iconPosition="left" href="#">
                 Download CV
               </Button>
             </div>

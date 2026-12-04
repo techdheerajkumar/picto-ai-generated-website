@@ -65,10 +65,10 @@ export default function Contact() {
                 <li key={d.label}>
                   <a className="address-card" href={d.href || '#contact'}>
                     <span className="address-card__icon">
-                      <img className="address-card__pin" src="/assets/pin.svg" alt="" width="24" height="24" />
+                      <img className="address-card__pin" src="./assets/pin.svg" alt="" width="24" height="24" />
                       <img
                         className="address-card__pin address-card__pin--hover"
-                        src="/assets/pin-hover.svg"
+                        src="./assets/pin-hover.svg"
                         alt=""
                         width="24"
                         height="24"
@@ -100,7 +100,7 @@ export default function Contact() {
               <Field label="Message" as="textarea" required className="field--message" {...fieldProps('message')} />
             </div>
             <div className="contact__submit">
-              <Button type="submit" icon="/assets/icon-send.svg">
+              <Button type="submit" icon="./assets/icon-send.svg">
                 Submit
               </Button>
               {sent && (

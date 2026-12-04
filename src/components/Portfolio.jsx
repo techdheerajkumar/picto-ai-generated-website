@@ -13,7 +13,7 @@ function ProjectCard({ project }) {
           <h3 className="project-card__title">{project.title}</h3>
           <p className="project-card__desc">{project.text}</p>
         </div>
-        <Button variant="outline" icon="/assets/arrow-right-primary.svg" href="#">
+        <Button variant="outline" icon="./assets/arrow-right-primary.svg" href="#">
           Case Study
         </Button>
       </div>
